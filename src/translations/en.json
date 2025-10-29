@@ -1,0 +1,16 @@
+{
+  "add_expense": "Add Expense",
+  "amount": "Amount",
+  "add": "Add",
+  "overview": "Overview",
+  "expenses": "Expenses",
+  "note": "Note",
+  "Food": "Food",
+  "Transport": "Transport",
+  "Rent": "Rent",
+  "Insurance": "Insurance",
+  "Shopping": "Shopping",
+  "Education": "Education",
+  "Leisure": "Leisure",
+  "Other": "Other"
+}

@@ -1,0 +1,16 @@
+{
+  "add_expense": "Ajouter une dépense",
+  "amount": "Montant",
+  "add": "Ajouter",
+  "overview": "Aperçu",
+  "expenses": "Dépenses",
+  "note": "Remarque",
+  "Food": "Alimentation",
+  "Transport": "Transport",
+  "Rent": "Loyer",
+  "Insurance": "Assurance",
+  "Shopping": "Achats",
+  "Education": "Éducation",
+  "Leisure": "Loisirs",
+  "Other": "Autre"
+}
